@@ -12,4 +12,4 @@ Cada manual tem seu próprio repositório. Este projeto funciona como índice pa
 
 ## Contribuições
 
-Use a branch `dev` para preparar alterações e abra um pull request para `main`. A `main` exige revisão e aprovação antes do merge.
+Use a branch `dev` para preparar alterações e abra um pull request para `main`. PRs de `vovolinux` podem ser mesclados após a revisão manual do proprietário. PRs de outras pessoas exigem uma aprovação de `vovolinux` para o commit atual; essa política é verificada pelo GitHub Actions.
